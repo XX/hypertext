@@ -13,6 +13,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   children block is passed by reference (`&Lazy<_>`) or by value (`Lazy<_>`).
 - `children-move` feature to make passing children by value the default when no
   `ref`/`move` marker is given.
+- `(...)` in attribute position to spread a list of attributes into an element, with
+  `NamedAttribute`, `AttributesBuffer`, and the `Attributes` context for attributes whose names are
+  only known at runtime.
 
 ## [0.12.1](https://github.com/vidhanio/hypertext/compare/hypertext-v0.12.0...hypertext-v0.12.1) - 2025-08-09
 
